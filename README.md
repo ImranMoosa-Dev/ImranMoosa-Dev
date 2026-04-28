@@ -66,7 +66,7 @@
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: 
+- 💼 LinkedIn: www.linkedin.com/in/imran-moosa-69469338b
 - 📧 Email: imranmirani894@gmail.com
 
 ---
