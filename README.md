@@ -66,7 +66,7 @@
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: www.linkedin.com/in/imran-moosa-69469338b
+- 💼 LinkedIn: www.linkedin.com/in/imran-moosa-devops
 - 📧 Email: imranmirani894@gmail.com
 
 ---
